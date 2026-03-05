@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Partiksha - BBA Student Portfolio showcasing academic background, skills, achievements, and contact information.">
+    <title>Partiksha | BBA Student Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-graduation-cap"></i></span>
+                <span class="logo-text">Partiksha</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-on-scroll">
+                <i class="fas fa-star"></i> BBA Student
+            </div>
+            <h1 class="hero-title animate-on-scroll">
+                Hi, I'm <span class="highlight">Partiksha</span>
+            </h1>
+            <p class="hero-tagline animate-on-scroll">
+                Motivated BBA student passionate about teamwork, communication, and business learning.
+            </p>
+            <div class="hero-buttons animate-on-scroll">
+                <a href="#about" class="btn btn-primary">
+                    <i class="fas fa-user"></i> About Me
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-envelope"></i> Contact
+                </a>
+            </div>
+            <div class="hero-stats animate-on-scroll">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="7.81">0</span>
+                    <span class="stat-label">SGPA</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="84">0</span>
+                    <span class="stat-label">12th %</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="3">0</span>
+                    <span class="stat-label">Achievements</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-info-circle"></i> Get to Know Me</span>
+                <h2 class="section-title">Academic Background</h2>
+                <p class="section-subtitle">A snapshot of my educational journey and achievements so far.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-intro animate-on-scroll">
+                    <div class="about-card glass-card">
+                        <div class="about-avatar">
+                            <div class="avatar-ring">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                        </div>
+                        <h3>Partiksha</h3>
+                        <p class="about-program">Bachelor of Business Administration</p>
+                        <p class="about-school"><i class="fas fa-school"></i> New Era Public School</p>
+                        <p class="about-description">
+                            I am a dedicated BBA student with a strong academic foundation and a passion for business
+                            management.
+                            My journey from school to college has been marked by consistent performance
+                            and active participation in co-curricular activities.
+                        </p>
+                    </div>
+                </div>
+                <div class="academics-grid">
+                    <div class="academic-card animate-on-scroll" style="--delay: 0.1s">
+                        <div class="academic-icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="academic-info">
+                            <h4>School</h4>
+                            <p class="academic-value">New Era Public School</p>
+                        </div>
+                    </div>
+                    <div class="academic-card animate-on-scroll" style="--delay: 0.2s">
+                        <div class="academic-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="academic-info">
+                            <h4>10th Marks</h4>
+                            <p class="academic-value">72%</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="72"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="academic-card animate-on-scroll" style="--delay: 0.3s">
+                        <div class="academic-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="academic-info">
+                            <h4>12th Marks</h4>
+                            <p class="academic-value">84%</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="84"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="academic-card animate-on-scroll" style="--delay: 0.4s">
+                        <div class="academic-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="academic-info">
+                            <h4>1st Semester</h4>
+                            <p class="academic-value">7.81 SGPA</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" data-width="78"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SKILLS SECTION ===================== -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-cogs"></i> What I Bring</span>
+                <h2 class="section-title">My Skills</h2>
+                <p class="section-subtitle">Core competencies that define my professional persona.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card animate-on-scroll" style="--delay: 0.1s">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon">
+                            <i class="fas fa-people-group"></i>
+                        </div>
+                        <div class="skill-ring">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="54" class="ring-bg" />
+                                <circle cx="60" cy="60" r="54" class="ring-fill" style="--percent: 90" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="skill-name">Teamwork</h3>
+                    <p class="skill-desc">Strong ability to collaborate effectively with diverse teams, contributing to
+                        collective success and shared goals.</p>
+                    <div class="skill-level">
+                        <span class="level-dot active"></span>
+                        <span class="level-dot active"></span>
+                        <span class="level-dot active"></span>
+                        <span class="level-dot active"></span>
+                        <span class="level-dot"></span>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-card animate-on-scroll" style="--delay: 0.2s">
+                    <div class="skill-icon-wrap">
+                        <div class="skill-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="skill-ring">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="54" class="ring-bg" />
+                                <circle cx="60" cy="60" r="54" class="ring-fill" style="--percent: 85" />
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="skill-name">Communication</h3>
+                    <p class="skill-desc">Excellent verbal and written communication skills, enabling clear and
+                        persuasive expression of ideas across contexts.</p>
+                    <div class="skill-level">
+                        <span class="level-dot active"></span>
+                        <span class="level-dot active"></span>
+                        <span class="level-dot active"></span>
+                        <span class="level-dot active"></span>
+                        <span class="level-dot"></span>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ACHIEVEMENTS SECTION ===================== -->
+    <section class="section achievements" id="achievements">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-trophy"></i> My Journey</span>
+                <h2 class="section-title">Achievements & Activities</h2>
+                <p class="section-subtitle">Milestones and experiences that shaped my college journey.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item animate-on-scroll" style="--delay: 0.1s">
+                    <div class="timeline-marker">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-badge">Cultural Event</div>
+                        <h3>Dancer at Freshers Party – Aagaaz</h3>
+                        <p>Participated as a dancer in the college freshers party event "Aagaaz", showcasing my artistic
+                            side and contributing to the vibrant cultural atmosphere of the college community.</p>
+                        <div class="timeline-tags">
+                            <span class="tag"><i class="fas fa-star"></i> Performance</span>
+                            <span class="tag"><i class="fas fa-users"></i> Team Spirit</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll" style="--delay: 0.2s">
+                    <div class="timeline-marker">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-badge">Business Event</div>
+                        <h3>Business Plan Competition – Avinya</h3>
+                        <p>Participated in the prestigious business plan competition "Avinya", developing and presenting
+                            innovative business ideas and honing my entrepreneurial thinking skills.</p>
+                        <div class="timeline-tags">
+                            <span class="tag"><i class="fas fa-lightbulb"></i> Innovation</span>
+                            <span class="tag"><i class="fas fa-chart-bar"></i> Business</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item animate-on-scroll" style="--delay: 0.3s">
+                    <div class="timeline-marker">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-badge">Leadership Role</div>
+                        <h3>Coordinator – Industrial Workshop</h3>
+                        <p>Performed my duty as a coordinator in an Industrial Workshop, managing logistics, guiding
+                            participants, and ensuring smooth execution of the event.</p>
+                        <div class="timeline-tags">
+                            <span class="tag"><i class="fas fa-crown"></i> Leadership</span>
+                            <span class="tag"><i class="fas fa-tasks"></i> Management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag"><i class="fas fa-paper-plane"></i> Reach Out</span>
+                <h2 class="section-title">Contact Me</h2>
+                <p class="section-subtitle">I'd love to hear from you. Feel free to get in touch!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <div class="contact-card glass-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>Name</h4>
+                        <p>Partiksha</p>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>Phone</h4>
+                        <p><a href="tel:7027023082">7027023082</a></p>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p><a href="mailto:partikshakharb731@gmail.com">partikshakharb731@gmail.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-form-wrap animate-on-scroll">
+                    <form class="contact-form glass-card" id="contact-form">
+                        <h3><i class="fas fa-paper-plane"></i> Send a Message</h3>
+                        <div class="form-group">
+                            <label for="form-name">Your Name</label>
+                            <input type="text" id="form-name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Your Email</label>
+                            <input type="email" id="form-email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" rows="4" placeholder="Write your message..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo"><i class="fas fa-graduation-cap"></i> Partiksha</span>
+                    <p>BBA Student | Aspiring Business Professional</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#achievements">Achievements</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="mailto:partikshakharb731@gmail.com" class="social-icon" aria-label="Email"><i
+                            class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Partiksha. All Rights Reserved. | Student Portfolio</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
